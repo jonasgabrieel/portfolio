@@ -9,34 +9,6 @@ Portfólio pessoal de Jonas Gabriel, desenvolvedor front-end formado em Ciência
 - [Formspree](https://formspree.io) para o envio do formulário de contato
 - Fontes VT323 e IBM Plex Sans, incluídas no projeto
 
-## Como rodar
-
-O site precisa de um servidor local. Aberto direto pelo arquivo, a animação do início não carrega.
-
-```bash
-git clone https://github.com/jonasgabrieel/portfolio.git
-cd portfolio
-```
-
-**No VS Code:** instale a extensão [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer), abra a pasta `portfolio`, clique com o botão direito em `index.html` e escolha **Open with Live Server**.
-
-**Pelo terminal, com Node.js:**
-
-```bash
-npx serve
-```
-
-## Estrutura
-
-```
-portfolio/
-├── index.html    Conteúdo da página
-├── style.css     Estilos (as cores ficam em :root, no início do arquivo)
-├── menu.js       Menu, animação, máscara do celular e envio do formulário
-├── fonts/        Fontes
-├── images/       Imagens e animação
-└── vendor/       Biblioteca Lottie
-```
 
 ## Projetos apresentados
 
