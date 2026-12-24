@@ -15,10 +15,10 @@ Portfólio pessoal de Jonas Gabriel, desenvolvedor front-end formado em Ciência
 | Projeto | Tecnologias | Link |
 | --- | --- | --- |
 | Radar Social | React, Node.js | [radarsocial.org](https://www.radarsocial.org) |
-| Glossário Sergipano de Libras | PHP | [dicionariolibras.aju.br](https://dicionariolibras.aju.br) |
+| Glossário Sergipano de Libras | PHP, phpMyAdmin | [dicionariolibras.aju.br](https://dicionariolibras.aju.br) |
 | Landing page da Tokseg | React, Tailwind CSS, JavaScript | [tokseg.com](https://tokseg.com) |
 | NAANEI: agendamento e prontuário digital | React, TypeScript, PostgreSQL | |
-| App de fluência em leitura | React Native, Expo, TypeScript | |
+| LEVI: Leitura Viva (app) | React Native, Expo, TypeScript | |
 
 ## Contato
 

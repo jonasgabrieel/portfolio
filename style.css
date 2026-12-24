@@ -67,25 +67,20 @@ h1 span { display: block; margin-top: 18px; color: var(--coral); font-size: .5em
 
 /* ===== Projetos ===== */
 .projeto { display: grid; grid-template-columns: 7fr 5fr; align-items: center; gap: 56px; margin-top: 88px; }
-.projeto-destaque { grid-template-columns: 1fr; gap: 32px; margin-top: 56px; }
-.telas img, .tela-longa { width: 100%; border: 1px solid var(--linha); border-radius: 14px; }
-.projeto-destaque .telas { display: grid; grid-template-columns: 1.248fr 1fr; gap: 20px; }
-.projeto-destaque .projeto-texto { display: grid; grid-template-columns: 7fr 5fr; column-gap: 56px; align-items: start; }
-.projeto-destaque h3 { grid-column: 1 / -1; }
-.projeto-destaque .etiquetas { grid-column: 1 / -1; }
+h2 + .projeto { margin-top: 56px; }
+.telas img { width: 100%; aspect-ratio: 5 / 3; object-fit: cover; object-position: top; border: 1px solid var(--linha); border-radius: 14px; }
 .projeto h3 { font-size: 44px; }
 .projeto-texto p { margin-top: 16px; color: var(--texto-suave); }
 .projeto-texto strong { color: var(--texto); font-weight: 600; }
-/* A página inteira rola ao passar o mouse, como na primeira versão do portfólio */
-.tela-longa { height: 420px; max-width: 356px; margin-inline: auto; background: url("images/tokseg.webp") top / 100% auto no-repeat; transition: background-position 5s; }
-.tela-longa:hover, .tela-longa:focus { background-position: bottom; }
-.etiquetas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.etiquetas { display: flex; flex-wrap: wrap; align-items: flex-start; align-content: flex-start; gap: 8px; margin-top: 20px; }
 .etiquetas li { padding: 5px 12px; border: 1px solid var(--coral); border-radius: 30px; font: 400 20px/1 var(--pixel); color: var(--pessego); }
 .link { display: inline-flex; align-items: center; gap: 10px; margin-top: 24px; padding: 6px 0; color: var(--menta); font-weight: 600; text-underline-offset: 5px; }
 .link:hover { color: var(--texto); }
 .link svg { width: .85em; }
-.sem-tela { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; margin-top: 96px; padding-top: 48px; border-top: 1px solid var(--linha); }
-.sem-tela p { margin-top: 14px; color: var(--texto-suave); }
+.sem-tela { margin-top: 96px; }
+.sem-tela article { display: grid; grid-template-columns: 5fr 7fr; grid-template-rows: auto 1fr; column-gap: 56px; padding: 40px 0; border-top: 1px solid var(--linha); }
+.sem-tela article:last-child { padding-bottom: 0; }
+.sem-tela p { grid-column: 2; grid-row: 1 / 3; color: var(--texto-suave); }
 
 /* ===== Experiência ===== */
 .experiencias { margin-top: 48px; }
@@ -140,10 +135,12 @@ form .botao { align-self: flex-start; }
     .secao { padding: 72px 0; }
     .inicio .interface { grid-template-columns: 1fr; min-height: 0; padding: 56px 0 40px; }
     .animacao { max-width: 300px; justify-self: center; }
-    .projeto, .projeto-destaque .projeto-texto, .sem-tela, .experiencias li, .tecnologias, .sobre, .contato { grid-template-columns: 1fr; }
+    .projeto, .experiencias li, .tecnologias, .sobre, .contato { grid-template-columns: 1fr; }
     .projeto { gap: 24px; margin-top: 64px; }
-    .projeto-destaque { margin-top: 36px; }
-    .sem-tela { gap: 48px; margin-top: 64px; }
+    h2 + .projeto { margin-top: 36px; }
+    .sem-tela { margin-top: 64px; }
+    .sem-tela article { display: block; }
+    .sem-tela p { margin-top: 14px; }
     .tecnologias { gap: 40px; }
     .sobre { gap: 36px; }
     .sobre img { width: 260px; border-radius: 32px; }
@@ -153,7 +150,6 @@ form .botao { align-self: flex-start; }
     .interface { width: calc(100% - 40px); }
     .inicio { background: linear-gradient(180deg, rgb(4 20 27 / .72) 60%, var(--fundo)), url("images/hero-mobile.webp") center / cover; }
     .inicio p { font-size: 18px; }
-    .projeto-destaque .telas { grid-template-columns: 1fr; gap: 14px; }
     .grupo-principal li { padding: 10px 16px; font-size: 25px; }
     .grupo-principal li svg { font-size: 26px; }
     .tecnologias ul { gap: 10px; }
@@ -161,5 +157,5 @@ form .botao { align-self: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .tela-longa, .botao { transition: none; }
+    .botao { transition: none; }
 }
